@@ -1,6 +1,6 @@
 module github.com/jupyter-infra/jupyter-k8s-aws
 
-go 1.27.2
+go 1.27.5
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.42.1
